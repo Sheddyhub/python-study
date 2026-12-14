@@ -25,3 +25,4 @@ num9=num8[0:2]+'.'+num8[2]
 num9=float(num9)
 print(num9)
 print(type(num9))
+  

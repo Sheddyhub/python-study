@@ -38,3 +38,14 @@ numbers.insert(1,60)
 #numbers.pop(2)
 numbers.pop()
 print(numbers)
+
+
+#Display mary
+my_list=["Alex","Mike",[10,20,['Apple','Mango',['Jane','Mary']],30],True,False]
+
+print(my_list[2])
+print(my_list[2][2][2][1])
+print(my_list)
+
+
+
